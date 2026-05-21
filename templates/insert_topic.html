@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        form{
+        width: 18rem;
+        height: 24rem;
+        border: 2px solid black;
+        border-radius: 10px;
+        display:grid;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        background-color:rgba(128, 128, 128, 0.602);
+        }
+
+        #btn:hover{
+            color: white;
+            background-color: blue;
+        }
+
+        h1{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: bold;
+        font-size:xx-large;
+        }
+    
+    </style>
+</head>
+<body>
+    <center>
+        <h1>TopicForm By DjangoForm</h1>
+        <form method="POST">
+            {% csrf_token %}
+            
+            {{ETDFO.as_p}}
+
+            <input type="submit" value="Insert" id="btn">
+        </form>
+    </center>
+</body>
+</html>
